@@ -1,0 +1,94 @@
+[
+  {
+    "title": "Daily Standup",
+    "date": "2024-01-15",
+    "startTime": "00:00",
+    "endTime": "01:30",
+    "color": "#f6be23"
+  },
+  {
+    "title": "Weekly catchup",
+    "date": "2024-01-15",
+    "startTime": "4:30",
+    "endTime": "7:30",
+    "color": "#f6501e"
+  },
+  {
+    "title": "Overlapping Event",
+    "date": "2024-01-15",
+    "startTime": "01:00",
+    "endTime": "02:00",
+    "color": "#ff0000"
+  },
+  {
+    "title": "Daily Standup",
+    "date": "2024-01-16",
+    "startTime": "09:00",
+    "endTime": "09:30",
+    "color": "#4285f4"
+  },
+  {
+    "title": "Team Meeting",
+    "date": "2024-01-16",
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "color": "#34a853"
+  },
+  {
+    "title": "Weekly Catchup",
+    "date": "2024-01-18",
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "color": "#ea4335"
+  },
+  {
+    "title": "Project Review",
+    "date": "2024-01-20",
+    "startTime": "13:00",
+    "endTime": "14:30",
+    "color": "#fbbc04"
+  },
+  {
+    "title": "Client Call",
+    "date": "2024-01-22",
+    "startTime": "11:00",
+    "endTime": "12:00",
+    "color": "#4285f4"
+  },
+  {
+    "title": "Daily Standup",
+    "date": "2024-01-22",
+    "startTime": "09:00",
+    "endTime": "09:30",
+    "color": "#4285f4"
+  },
+  {
+    "title": "Sprint Planning",
+    "date": "2024-01-25",
+    "startTime": "10:00",
+    "endTime": "12:00",
+    "color": "#9c27b0"
+  },
+  {
+    "title": "Code Review",
+    "date": "2024-01-25",
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "color": "#ff9800"
+  },
+  {
+    "title": "Daily Standup",
+    "date": "2024-01-29",
+    "startTime": "09:00",
+    "endTime": "09:30",
+    "color": "#4285f4"
+  },
+  {
+    "title": "Workshop",
+    "date": "2024-01-30",
+    "startTime": "14:00",
+    "endTime": "16:00",
+    "color": "#00bcd4"
+  }
+]
+
